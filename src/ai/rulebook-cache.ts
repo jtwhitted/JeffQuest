@@ -6,7 +6,7 @@ import type { AskRulebookInput, AskRulebookOutput } from './flows/ask-rulebook';
 // typical "set up the game, ask a few rules questions" session without
 // caches lingering (and being billed) indefinitely.
 const CACHE_TTL_SECONDS = 3600;
-const MODEL = 'gemini-3-flash-preview';
+const MODEL = 'gemini-2.5-flash';
 
 const RULEBOOK_SYSTEM_INSTRUCTION = `You are the "Rules Wizard," an expert on board game rules. Your task is to answer a user's question based *only* on the rulebook documents provided below.
 

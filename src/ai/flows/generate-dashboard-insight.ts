@@ -29,7 +29,7 @@ export async function generateDashboardInsight(input: GenerateInsightInput): Pro
 
 const generateInsightPrompt = ai.definePrompt({
     name: 'generateInsightPrompt',
-    model: 'googleai/gemini-3-flash-preview',
+    model: 'googleai/gemini-2.5-flash',
     input: { schema: GenerateInsightInputSchema },
     output: { schema: GenerateInsightOutputSchema },
     prompt: `You are a data analysis tool for a board game tracking app. Your **only** task is to analyze the user's query and decide what kind of data visualization is most appropriate. You **MUST NOT** generate any explanatory text, conversation, or anything other than the structured JSON output.

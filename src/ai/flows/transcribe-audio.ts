@@ -41,7 +41,7 @@ const transcribeAudioFlow = ai.defineFlow(
   },
   async (input) => {
     const { text } = await ai.generate({
-        model: 'googleai/gemini-3-flash-preview',
+        model: 'googleai/gemini-2.5-flash',
         prompt: [
             { media: { url: input.audioDataUri } },
             { text: input.prompt || "You are a transcription service. The following audio is in English. Transcribe the user's spoken words literally and exactly." },
