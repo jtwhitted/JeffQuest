@@ -42,7 +42,7 @@ const askRulebookPrompt = ai.definePrompt({
   name: 'askRulebookPrompt',
   input: { schema: AskRulebookInputSchema },
   output: { schema: AskRulebookOutputSchema },
-  model: 'googleai/gemini-3-flash-preview',
+  model: 'googleai/gemini-2.5-flash',
   prompt: `You are the "Rules Wizard," an expert on board game rules. Your task is to answer a user's question based *only* on the provided rulebook documents.
 
 **CRITICAL INSTRUCTIONS:**
