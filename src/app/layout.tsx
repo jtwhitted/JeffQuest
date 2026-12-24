@@ -1,6 +1,6 @@
 
 import type { Metadata } from 'next';
-import { PT_Sans } from 'next/font/google';
+import { PT_Sans, Space_Grotesk } from 'next/font/google';
 import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 import { SidebarProvider } from '@/components/ui/sidebar';
@@ -13,6 +13,12 @@ const ptSans = PT_Sans({
   subsets: ['latin'],
   weight: ['400', '700'],
   variable: '--font-pt-sans',
+});
+
+const spaceGrotesk = Space_Grotesk({
+  subsets: ['latin'],
+  weight: ['500', '700'],
+  variable: '--font-headline',
 });
 
 export const metadata: Metadata = {
@@ -33,7 +39,7 @@ export default async function RootLayout({
 
   return (
     <html lang="en" className="dark">
-      <body className={cn('font-body antialiased', ptSans.variable)}>
+      <body className={cn('font-body antialiased', ptSans.variable, spaceGrotesk.variable)}>
         <GameProvider initialData={initialData}>
           <SidebarProvider>
             <AppLayoutClient>{children}</AppLayoutClient>

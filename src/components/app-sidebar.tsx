@@ -69,7 +69,7 @@ export default function AppSidebar({ onLinkClick }: AppSidebarProps) {
         ))}
       </SidebarMenu>
       <div className="p-2">
-          <Button className="w-full" onClick={() => handleLinkClick('/sessions/new')}>
+          <Button variant="gradient" className="w-full" onClick={() => handleLinkClick('/sessions/new')}>
               <PlusCircle className="mr-2" />
               New Session
           </Button>
